@@ -1,19 +1,74 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>工作记忆 · 使用帮助</title><style>body{font:17px/1.85 -apple-system,"PingFang SC",sans-serif;max-width:720px;padding:42px 6%;margin:auto;color:#182941}nav{font-size:15px}article{border-top:1px solid #cbd5e1;margin-top:44px;padding-top:24px}h1{font-size:29px;line-height:1.25}h2{font-size:21px;margin-top:30px}a{color:#2058cf}</style>
-<nav><a href="#zh">简体中文</a> · <a href="#en" lang="en">English</a></nav><main id="zh"><h1>工作记忆 · 使用帮助</h1>
-<h2>记忆保存在哪里？</h2><p>录音和备注只保存在当前 Mac 用户的应用专属文件夹中，工作记忆不会上传。点收件箱左下角或菜单栏面板中的「仅存本机」，可以查看已保存录音的占用空间和清理规则。与别人共用 Mac 时，建议分别使用独立的登录账户。</p>
-<h2>如何开始？</h2><p>取得在场人员同意后，点击「设置录音方式」或右上角的「设置」。手动模式只在本次运行内生效。自动模式下选择「连接指定 Wi-Fi」，点击「使用当前 Wi-Fi」并允许系统定位，核实网络名称后再启用。同名网络也会触发，建议配合工作时段使用。「仅保存设置」不会开启录音。登录启动需要单独开启。首次使用可能需要在系统设置中批准麦克风、定位和登录项。</p>
-<h2>找不到刚才的记忆？</h2><p>检查顶部的录音状态、已选网络和工作时间。录音通常每 5 分钟保存一次。点击「标记刚才」可立即保存并命名。应用会在连续录音中按约 30 分钟分组，不会判断讨论主题。标记后，新片段会单独分组。</p>
-<h2>为什么没有声音？</h2><p>开始时优先使用 USB 麦克风，再尝试内置麦克风。检查设备是否静音。电脑休眠时无法录音，部分机型合盖后会断开内置麦克风。暂停后检查输入设备，再重新启用。</p>
-<h2>怎样整理和使用记忆？</h2><p>点击一段记忆，填写标题、项目和备注。勾选后点「导出记忆包」，核对范围和任务后导出。文件夹中的录音、任务和时间索引可由你自行提供给支持音频的工具。应用不会自动分析或上传内容。导出至 iCloud 云盘等同步文件夹可能触发云同步，导出的副本需要自行删除。</p>
-<h2>如何删除？</h2><p>使用每一行的更多菜单或收件箱底部的「删除」菜单。删除最近时段会暂停录音。退出时停止录音，过期清理会在下次运行时补做。已导出的文件需另行删除。</p>
-<h2>联系开发者</h2><p>遇到问题或有功能建议，请发邮件至 <a href="mailto:babyfeiccd@qq.com">babyfeiccd@qq.com</a>。请说明 macOS 版本和操作步骤，并省略录音、讨论内容及其他个人资料。</p>
-<p><a href="privacy.html">隐私政策</a></p>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>工作记忆 · 使用帮助 / Work Memory Support</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 17px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; max-width: 720px; padding: 36px 6% 64px; margin: auto; color: #1e293b; background: #fff; overflow-wrap: break-word; }
+    nav { font-size: 15px; }
+    h1 { font-size: 30px; line-height: 1.25; }
+    h2 { font-size: 21px; margin: 32px 0 8px; }
+    p, ol { margin: 8px 0; }
+    ol { padding-inline-start: 1.5em; }
+    li + li { margin-top: 8px; }
+    section + section { border-top: 1px solid #cbd5e1; margin-top: 44px; padding-top: 24px; }
+    a { color: #2258b9; text-underline-offset: 3px; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e5e7eb; background: #17191d; }
+      a { color: #93bfff; }
+      section + section { border-color: #465365; }
+    }
+  </style>
+</head>
+<body>
+<nav aria-label="Language"><a href="#zh">简体中文</a> · <a href="#en" lang="en">English</a></nav>
+<main>
+  <section id="zh" lang="zh-CN">
+    <h1>工作记忆 · 使用帮助</h1>
+    <h2>第一次怎么用？</h2>
+    <ol>
+      <li>打开「工作记忆」，在引导第一页了解如何在 Mac 上记录讨论、保留 7 天并交给自己的 AI 复盘。</li>
+      <li>点「下一步」，选「手动开启」或「工作 Wi-Fi」。按设置提示授权麦克风，取得在场人员同意后确认开启。也可以点「稍后设置」。</li>
+      <li>有了录音后，在第三页或首页点「复制提示词」，粘贴到这台 Mac 上能访问本机文件的 AI 助手中，例如 Codex 或豆包工作。在首页右下角点「使用指南」可以重看这三步。</li>
+    </ol>
+    <h2>怎样让 Mac 在工作 Wi-Fi 下自动录音？</h2>
+    <p>先连上工作网络。在引导中选「工作 Wi-Fi」，或从右上角「设置」打开「录音设置」，选「连接指定 Wi-Fi」。按提示允许定位以识别当前网络，核对名称后点「使用当前 Wi-Fi」。确认麦克风权限和在场人员同意后，点「启用自动录音」。录音时段和登录 Mac 时打开应用均为可选项。</p>
+    <p>应用运行时，网络和所设时段均符合才会录音。离开网络、无法确认网络或时段结束时会停录。同名 Wi-Fi 也可能触发。可以随时从菜单栏查看状态或暂停；关闭主窗口后，应用仍在菜单栏运行。</p>
+    <h2>录音在哪里？为什么刚才没有记录？</h2>
+    <p>从菜单栏点「查看记忆」，首页顶部显示当前是否录音。「记忆文件夹」旁可复制完整路径，也可点「在访达中显示」。录音每 5 分钟保存一段。点「仅存本机 · 保留 7 天」可查看占用空间与清理规则。录音和备注只保存在当前 Mac 账户的应用文件夹内，与他人共用同一登录账户时，对方也能访问。</p>
+    <p>遇到「等待工作 Wi-Fi」时，先确认实际连接了指定网络，再检查录音时段。网络读取失败可点「重新检测」。权限被拒绝时，按录音设置中的按钮打开对应系统设置。录音无声时检查麦克风、输入音量和静音状态。Mac 休眠期间无法录音。</p>
+    <h2>怎样用自己的 AI 复盘？</h2>
+    <p>首页「用 AI 复盘」下的「复制提示词」会复制这台 Mac 的录音目录和<a href="https://babyfeiccd.com/work-memory/skill/SKILL.md">官方中文 Skill</a> 链接。把提示词发给能读取该目录的助手，默认复盘发出消息前 15 分钟的讨论，按时间整理决定、待办和待确认的问题。工作记忆不会上传录音。助手首次下载语音工具或准备把内容交给云端模型时，提示词会要求它先说明范围并征求你的同意。</p>
+    <h2>怎样导出或删除？</h2>
+    <p>打开「设置」→「管理记忆」，可以搜索、编辑、星标和删除。勾选相关记忆并点「导出记忆包」，核对范围后选择保存位置。请自行管理导出副本；保存到 iCloud 云盘等同步文件夹可能触发同步。原录音从开始时算起保存 7 天，在退出或休眠期间到期的文件，会在下次启动或唤醒后清理。</p>
+    <h2>联系开发者</h2>
+    <p>请将 macOS 版本和问题发生的步骤发至 <a href="mailto:babyfeiccd@qq.com">babyfeiccd@qq.com</a>。请省略录音、讨论内容和其他个人资料。</p>
+    <p><a href="privacy.html">隐私政策</a></p>
+  </section>
+  <section id="en" lang="en">
+    <h1>Work Memory Support</h1>
+    <h2>How do I get started?</h2>
+    <ol>
+      <li>Open Work Memory. The first page introduces recording on your Mac, seven-day local storage and recaps with your own AI assistant.</li>
+      <li>Click Next and choose Manual or Work Wi-Fi. Follow the microphone permission prompt, get consent from everyone present and confirm to enable recording. You can also choose Set Up Later.</li>
+      <li>Once you have a recording, click Copy Prompt on the third page or the main window. Paste it into an assistant on this Mac that can read local files, such as Codex or Doubao Work. Click Getting Started at the bottom right of the main window to revisit the guide.</li>
+    </ol>
+    <h2>How do I start recording automatically on work Wi-Fi?</h2>
+    <p>Connect to your work network. Choose Work Wi-Fi in the guide, or open Settings → Recording Settings and choose On Wi-Fi. When prompted, allow Location Services so the app can identify the current network. Check the name, then click Use Current Wi-Fi. Grant microphone permission, confirm that everyone has agreed and click Enable Auto-Recording. Working hours and opening the app at login are optional.</p>
+    <p>While the app is running, recording starts when the Wi-Fi and any configured hours match. Recording stops when you leave the network, the app cannot confirm the network, or your hours end. Another network with the same name can also trigger recording. Check the menu bar for the current status or to pause. Closing the main window keeps the app running in the menu bar.</p>
+    <h2>Where are my recordings? Why is a discussion missing?</h2>
+    <p>Click View Memories in the menu bar to open the main window. Its top row shows whether recording is active. In Memory Folder, copy the full path or click Show in Finder. Audio is saved in five-minute segments. Click On this Mac · Kept for 7 days for storage usage and retention details. Recordings and notes stay in the current Mac account’s app folder. Anyone sharing that login can access them.</p>
+    <p>If you see Waiting for work Wi-Fi, check the connected network and your recording hours. If the app cannot read the network, use the retry control. If permission was denied, use the button in Recording Settings to open the corresponding System Settings pane. For silent audio, check your microphone, input volume and mute settings. Your Mac cannot record while asleep.</p>
+    <h2>How do I recap a discussion with my AI assistant?</h2>
+    <p>Under Review with AI, click Copy Prompt. The prompt includes this Mac’s recordings folder and a link to the <a href="https://babyfeiccd.com/work-memory/skill/en/SKILL.md">official English Skill</a>. Send it to an assistant with access to that folder. By default, it asks for decisions, next steps and open questions from the 15 minutes before you sent the message, with timestamps. Work Memory never uploads recordings. The prompt asks the assistant to explain the scope and get your consent before downloading speech tools for the first time or sharing content with a cloud model.</p>
+    <h2>How do I export or delete memories?</h2>
+    <p>Open Settings → Manage Memories to search, edit, star or delete entries. Select memories and click Export Package, check the time range and choose a destination. You manage exported copies. Saving them to a synced folder such as iCloud Drive may send them to the cloud. Original recordings expire seven days after they start. If they expire while the app is closed or your Mac is asleep, cleanup resumes on the next launch or wake.</p>
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:babyfeiccd@qq.com">babyfeiccd@qq.com</a> with your macOS version and the steps to reproduce the issue. Please omit recordings, discussion contents and personal information.</p>
+    <p><a href="privacy.html#en">Privacy Policy</a></p>
+  </section>
 </main>
-
-<article lang="en" id="en"><h1>Work Memory Support</h1>
-<h2>Where is my data stored?</h2><p>Recordings and notes are stored in your Mac user account. Work Memory operates offline. Open “On this Mac” in the sidebar or menu bar panel to check storage and retention. Use separate Mac logins on shared devices.</p>
-<h2>How do I start?</h2><p>Get consent from everyone present. Open recording settings and choose Manual or On Wi-Fi. To record automatically on a selected network, allow Location Services and check the Wi-Fi name. Networks with the same name can also trigger recording. Set hours to restrict when recording can start.</p>
-<h2>How do I save a discussion?</h2><p>The app saves recordings in five-minute segments. Use Bookmark to save immediately and add a title, project or note. Continuous segments are grouped into memories of about 30 minutes.</p>
-<h2>How do I pause or delete a recording?</h2><p>Pause from the menu bar or quit the app to stop recording. Closing the window keeps the app running. Use the menu beside a memory or the Delete menu to remove saved content. The app clears expired segments after seven days while running, or when it next starts or wakes.</p>
-<h2>How do exports work?</h2><p>Choose memories, review the time range and confirm a folder. A package contains audio, instructions, a time index and applicable notes. You control sharing and deletion. Cloud folders may sync exported files.</p>
-<h2>Contact</h2><p>Email <a href="mailto:babyfeiccd@qq.com">babyfeiccd@qq.com</a> with your macOS version and steps to reproduce the issue. Please omit recordings and sensitive information.</p><a href="privacy.html#en">Privacy Policy</a></article></html>
+</body>
+</html>
